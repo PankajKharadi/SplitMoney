@@ -1,0 +1,104 @@
+<mxfile host="app.diagrams.net" modified="2026-09-25T10:20:00.000Z" agent="ChatGPT" version="24.7.17">
+  <diagram id="splitmoney-class" name="Class Diagram">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Admin -->
+        <mxCell id="admin" value="&lt;b&gt;Admin&lt;/b&gt;&lt;hr&gt;- adminId : int&lt;br&gt;- name : String&lt;br&gt;- email : String&lt;hr&gt;+ manageUser()&lt;br&gt;+ manageGroup()&lt;br&gt;+ viewExpense()&lt;br&gt;+ viewSettlement()&lt;br&gt;+ viewFeedback()&lt;br&gt;+ viewHistory()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="620" y="30" width="270" height="240" as="geometry"/>
+        </mxCell>
+
+        <!-- User -->
+        <mxCell id="user" value="&lt;b&gt;User&lt;/b&gt;&lt;hr&gt;- userId : int&lt;br&gt;- name : String&lt;br&gt;- email : String&lt;br&gt;- password : String&lt;hr&gt;+ register()&lt;br&gt;+ login()&lt;br&gt;+ createGroup()&lt;br&gt;+ addExpense()&lt;br&gt;+ makeSettlement()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="90" y="330" width="250" height="210" as="geometry"/>
+        </mxCell>
+
+        <!-- Group -->
+        <mxCell id="group" value="&lt;b&gt;Group&lt;/b&gt;&lt;hr&gt;- groupId : int&lt;br&gt;- groupName : String&lt;br&gt;- createdDate : Date&lt;hr&gt;+ createGroup()&lt;br&gt;+ addMember()&lt;br&gt;+ removeMember()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="420" y="330" width="240" height="180" as="geometry"/>
+        </mxCell>
+
+        <!-- Expense -->
+        <mxCell id="expense" value="&lt;b&gt;Expense&lt;/b&gt;&lt;hr&gt;- expenseId : int&lt;br&gt;- amount : double&lt;br&gt;- description : String&lt;br&gt;- expenseDate : Date&lt;br&gt;- splitType : String&lt;hr&gt;+ addExpense()&lt;br&gt;+ calculateSplit()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="760" y="330" width="250" height="210" as="geometry"/>
+        </mxCell>
+
+        <!-- GroupMember -->
+        <mxCell id="groupmember" value="&lt;b&gt;GroupMember&lt;/b&gt;&lt;hr&gt;- memberId : int&lt;br&gt;- role : String&lt;br&gt;- joinedDate : Date&lt;hr&gt;+ addMember()&lt;br&gt;+ removeMember()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="410" y="600" width="250" height="170" as="geometry"/>
+        </mxCell>
+
+        <!-- ExpenseParticipant -->
+        <mxCell id="participant" value="&lt;b&gt;ExpenseParticipant&lt;/b&gt;&lt;hr&gt;- participantId : int&lt;br&gt;- shareAmount : double&lt;br&gt;- percentage : double&lt;hr&gt;+ calculateShare()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="600" width="250" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Settlement -->
+        <mxCell id="settlement" value="&lt;b&gt;Settlement&lt;/b&gt;&lt;hr&gt;- settlementId : int&lt;br&gt;- amount : double&lt;br&gt;- settlementDate : Date&lt;br&gt;- status : String&lt;hr&gt;+ makePayment()&lt;br&gt;+ updateStatus()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="90" y="600" width="250" height="190" as="geometry"/>
+        </mxCell>
+
+        <!-- Feedback -->
+        <mxCell id="feedback" value="&lt;b&gt;Feedback&lt;/b&gt;&lt;hr&gt;- feedbackId : int&lt;br&gt;- message : String&lt;br&gt;- rating : int&lt;br&gt;- createdDate : Date&lt;hr&gt;+ submitFeedback()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="700" y="820" width="230" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- History -->
+        <mxCell id="history" value="&lt;b&gt;History&lt;/b&gt;&lt;hr&gt;- historyId : int&lt;br&gt;- action : String&lt;br&gt;- actionDate : Date&lt;hr&gt;+ viewHistory()&lt;br&gt;+ recordAction()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;align=left;spacingLeft=8;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="820" width="230" height="160" as="geometry"/>
+        </mxCell>
+
+        <!-- Admin management/access associations -->
+        <mxCell id="a1" value="manages" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="user">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a2" value="manages" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="group">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a3" value="views / manages" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="expense">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a4" value="views / manages" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="settlement">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a5" value="reviews" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="feedback">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="a6" value="views" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;strokeWidth=2;" edge="1" parent="1" source="admin" target="history">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Normal system associations -->
+        <mxCell id="r1" value="creates / joins" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="group">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="has" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="group" target="groupmember">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3" value="records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="group" target="expense">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="expense">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5" value="participates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="participant">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r6" value="has participants" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="expense" target="participant">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r7" value="makes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="settlement">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r8" value="submits" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="feedback">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="r9" value="generates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;" edge="1" parent="1" source="user" target="history">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
